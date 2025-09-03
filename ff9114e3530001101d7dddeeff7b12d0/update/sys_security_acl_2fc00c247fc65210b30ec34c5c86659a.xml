@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>true</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>2f7f37d07fc65210b30ec34c5c86657f</name>
+        <operation display_value="execute">execute</operation>
+        <script><![CDATA[answer = gs.getSession().isLoggedIn();
+if (!answer) {
+    answer = gs.getProperty('glide.security.allow_unauth_roleless_acl', false);
+}]]></script>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2024-11-20 00:05:24</sys_created_on>
+        <sys_id>2fc00c247fc65210b30ec34c5c86659a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>2f7f37d07fc65210b30ec34c5c86657f</sys_name>
+        <sys_package display_value="GRC: Risk Shared Common Components" source="sn_irm_shared_cmn">ff9114e3530001101d7dddeeff7b12d0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GRC: Risk Shared Common Components">ff9114e3530001101d7dddeeff7b12d0</sys_scope>
+        <sys_update_name>sys_security_acl_2fc00c247fc65210b30ec34c5c86659a</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:04:01</sys_updated_on>
+        <type display_value="ux_data_broker">6d9c40e9531210101cb3ddeeff7b12f6</type>
+    </sys_security_acl>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="GRC: Risk Shared Common Components">ff9114e3530001101d7dddeeff7b12d0</claim_owner_scope>
+        <claim_timestamp>1991099896c0000001</claim_timestamp>
+        <metadata_update_name>sys_security_acl_2fc00c247fc65210b30ec34c5c86659a</metadata_update_name>
+        <previous_claim_app_version>21.0.2</previous_claim_app_version>
+        <previous_claim_name>GRC: Risk Shared Common Components</previous_claim_name>
+        <previous_claim_scope>ff9114e3530001101d7dddeeff7b12d0</previous_claim_scope>
+        <sys_created_by>apoorva.patel@plat4mation.com</sys_created_by>
+        <sys_created_on>2025-09-03 17:22:01</sys_created_on>
+        <sys_id>0e7ee5c91bf7ee10bdd66571b24bcb2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apoorva.patel@plat4mation.com</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:22:01</sys_updated_on>
+    </sys_claim>
+</record_update>

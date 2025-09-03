@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_app_customization">
+    <sys_app_customization action="INSERT_OR_UPDATE">
+        <sys_created_by>apoorva.patel@plat4mation.com</sys_created_by>
+        <sys_created_on>2025-09-03 17:22:01</sys_created_on>
+        <sys_id>4e7ee5c91bf7ee10bdd66571b24bcb2e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apoorva.patel@plat4mation.com</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:22:01</sys_updated_on>
+        <vendor_app display_value="GRC: Risk Shared Common Components">ff9114e3530001101d7dddeeff7b12d0</vendor_app>
+        <vendor_app_version>21.0.2</vendor_app_version>
+        <version>1.0.0</version>
+        <war_version>glide-zurich-07-01-2025__patch0-07-15-2025_07-23-2025_1759.zip</war_version>
+    </sys_app_customization>
+</record_update>

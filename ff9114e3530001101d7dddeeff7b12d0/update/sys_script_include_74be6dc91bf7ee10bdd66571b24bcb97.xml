@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>sn_irm_shared_cmn.IRMUtils</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>IRMUtils</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var IRMUtils = Class.create();
+IRMUtils.prototype = {
+    initialize: function() {
+    },
+// comment1
+// comment2
+    type: 'IRMUtils'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>apoorva.patel@plat4mation.com</sys_created_by>
+        <sys_created_on>2025-09-03 17:23:23</sys_created_on>
+        <sys_id>74be6dc91bf7ee10bdd66571b24bcb97</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>IRMUtils</sys_name>
+        <sys_package display_value="GRC: Risk Shared Common Components" source="sn_irm_shared_cmn">ff9114e3530001101d7dddeeff7b12d0</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="GRC: Risk Shared Common Components">ff9114e3530001101d7dddeeff7b12d0</sys_scope>
+        <sys_update_name>sys_script_include_74be6dc91bf7ee10bdd66571b24bcb97</sys_update_name>
+        <sys_updated_by>apoorva.patel@plat4mation.com</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:24:27</sys_updated_on>
+    </sys_script_include>
+    <sys_claim action="INSERT_OR_UPDATE">
+        <claim_owner_scope display_value="GRC: Risk Shared Common Components">ff9114e3530001101d7dddeeff7b12d0</claim_owner_scope>
+        <claim_timestamp>199109c51490000001</claim_timestamp>
+        <metadata_update_name>sys_script_include_74be6dc91bf7ee10bdd66571b24bcb97</metadata_update_name>
+        <previous_claim_app_version>21.0.2</previous_claim_app_version>
+        <previous_claim_name>GRC: Risk Shared Common Components</previous_claim_name>
+        <previous_claim_scope>ff9114e3530001101d7dddeeff7b12d0</previous_claim_scope>
+        <sys_created_by>apoorva.patel@plat4mation.com</sys_created_by>
+        <sys_created_on>2025-09-03 17:25:03</sys_created_on>
+        <sys_id>a62fa90d1bf7ee10bdd66571b24bcb9e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apoorva.patel@plat4mation.com</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:25:03</sys_updated_on>
+    </sys_claim>
+    <sys_es_latest_script action="INSERT_OR_UPDATE">
+        <id>74be6dc91bf7ee10bdd66571b24bcb97</id>
+        <sys_created_by>apoorva.patel@plat4mation.com</sys_created_by>
+        <sys_created_on>2025-09-03 17:23:23</sys_created_on>
+        <sys_id>46ce210d1bf7ee10bdd66571b24bcb91</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>apoorva.patel@plat4mation.com</sys_updated_by>
+        <sys_updated_on>2025-09-03 17:23:23</sys_updated_on>
+        <table>sys_script_include</table>
+        <use_es_latest>true</use_es_latest>
+    </sys_es_latest_script>
+</record_update>
